@@ -1,1 +1,1 @@
-   
+<center>[返回 Home 页面](https://github.com/wallleap/rime-conf/wiki)</center>
