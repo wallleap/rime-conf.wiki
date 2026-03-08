@@ -1,1 +1,1 @@
-下一项：[1](https://github.com/wallleap/rime-conf/wiki/%E5%AF%BC%E5%85%A5-Rime-%E9%85%8D%E7%BD%AE)
+   
