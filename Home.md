@@ -7,5 +7,5 @@
 
 ## 进阶
 
-1. [添加词库](#)
+1. [添加词库](https://github.com/wallleap/rime-conf/wiki/%E6%B7%BB%E5%8A%A0%E8%AF%8D%E5%BA%93)
 2. [修改配置](#)
