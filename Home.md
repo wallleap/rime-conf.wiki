@@ -1,1 +1,11 @@
-Welcome to the rime-conf wiki!
+## 基础使用
+
+1. [安装 Rime 发行版](https://github.com/wallleap/rime-conf/wiki/%E5%AE%89%E8%A3%85-Rime-%E5%8F%91%E8%A1%8C%E7%89%88)
+2. [导入 Rime 配置](https://github.com/wallleap/rime-conf/wiki/%E5%AF%BC%E5%85%A5-Rime-%E9%85%8D%E7%BD%AE)
+3. [点击部署](#)
+4. [开始输入](#)
+
+## 进阶
+
+1. [添加词库](#)
+2. [修改配置](#)
